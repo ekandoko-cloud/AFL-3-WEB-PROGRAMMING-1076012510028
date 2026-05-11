@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+    <title>Homepage</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<nav id="navbar" class="navbar">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="nav-logo">ezekiel's<span>.blog</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="hobby.html">Hobby</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="hero-section">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-bg-glow-2"></div>
+    <div class="section max-w-6xl mx-auto w-full">
+        <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+            <div class="flex-1 w-full max-w-lg animate-fade-up">
+                <div class="code-block animate-float">
+                    <div class="code-dots">
+                        <div class="code-dot" style="background: #ff5f57;"></div>
+                        <div class="code-dot" style="background: #febc2e;"></div>
+                        <div class="code-dot" style="background: #28c840;"></div>
+                        <span style="font-size: 11px; color: gray; margin-left: 8px;">main.java</span>
+                    </div>
+                    <div>
+                        <span class="code-keyword">public class</span> <span class="code-class">main</span> {
+                    </div>
+                    <div style="padding-left: 24px;">
+                        <span class="code-keyword">public static void</span>
+                        <span class="code-method">main</span>(
+                        <span class="code-class">String</span>[] args) {
+                    </div>
+                    <div style="padding-left: 48px;">
+                        <span class="code-keyword">public void</span>
+                        <span class="code-method">myInfo</span>(
+                        <span class="code-class">String</span> name,
+                        <span class="code-class">String</span> uni) {
+                    </div>
+                    <div style="padding-left: 48px;">}</div>
+                    <div style="padding-left: 24px;">}</div>
+                    <div style="padding-left: 24px; margin-top: 8px;">
+                        <span class="code-class">String</span>
+                        <span class="code-var">name</span> =
+                        <span class="code-string">"Ezekiel Reuben Kandoko"</span>;
+                    </div>
+                    <div style="padding-left: 24px;">
+                        <span class="code-class">String</span>
+                        <span class="code-var">uni</span> =
+                        <span class="code-string">"Universitas Ciputra"</span>;
+                    </div>
+                    <div style="padding-left: 24px;">
+                        <span class="code-class">String</span>
+                        <span class="code-var">major</span> =
+                        <span class="code-string">"IMT"</span>;
+                    </div>
+                    <div style="padding-left: 24px; margin-top: 12px;">
+                        <span class="code-comment">// Hello, I'm Ezekiel Reuben Kandoko.</span>
+                    </div>
+                    <div style="padding-left: 24px;">
+                        <span class="code-comment">// Student @ Universitas Ciputra Surabaya</span>
+                    </div>
+                    <div style="padding-left: 24px;">
+                        <span class="code-comment">// Beginner programmer, Java enthusiast</span>
+                    </div>
+                    <div style="padding-left: 24px;">
+                        <span class="code-comment">// Planning more coding projects ✨</span>
+                    </div>
+                    <div>}</div>
+                </div>
+
+                <div class="flex flex-wrap gap-3 mt-6">
+                    <a href="#projects" class="btn-primary">View Projects →</a>
+                    <a href="#skills" class="btn-outline">View Skills</a>
+                    <a href="#contacts" class="btn-outline">My Contacts</a>
+                </div>
+            </div>
+
+            <div class="flex-shrink-0 animate-fade-up delay-2 flex justify-center">
+                <div class="profile-image-wrapper animate-pulse-glow">
+                    <img src="https://media.licdn.com/dms/image/v2/D4E03AQEfEruy7mBeuA/profile-displayphoto-scale_200_200/B4EZizdVaHHIAY-/0/1755357479348?e=2147483647&v=beta&t=4AoYZyAlypo9xC10CLcKr62EN4VlmefryTvPZfOJVec"
+                         alt="Ezekiel Reuben Kandoko"/>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" style="padding: 80px; background: #111118;">
+    <div class="section max-w-6xl mx-auto">
+        <div class="reveal">
+            <div class="section-label">My Projects</div>
+            <h2 class="section-title mb-10">My <span>Works</span></h2>
+        </div>
+
+        <div class="project-card reveal delay-1">
+            <div style="height: 200px; overflow: hidden;">
+                <img src="images/space-invaders.png" alt="Space Invaders Game"
+                     style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .5s ease;"
+                     onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"/>
+            </div>
+            <div class="project-card-body">
+                <h3 class="project-card-title">Space Invaders Game</h3>
+                <p class="project-card-desc">A classic arcade retro game where you play as a spaceship pilot to defend
+                    Earth from alien invaders.</p>
+                <div class="flex gap-2 flex-wrap">
+                    <span class="tech-tag tag-python">Python</span>
+                    <span class="tech-tag tag-pygame">Pygame</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card reveal delay-1">
+            <div style="height: 200px; overflow: hidden;">
+                <img src="images/typemaster.png" alt="Typemaster"
+                     style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .5s ease;"
+                     onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"/>/>/>
+            </div>
+            <div class="project-card-body">
+                <h3 class="project-card-title">TypeMaster</h3>
+                <p class="project-card-desc">A typing speed test application inspired by Monkeytype. Features real-time
+                    WPM tracking and leaderboard.</p>
+                <div class="flex gap-2 flex-wrap">
+                    <span class="tech-tag tag-java">Java</span>
+                    <span class="tech-tag tag-swing">JavaSwing</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" style="padding: 80px;">
+    <div class="section max-w-6xl mx-auto">
+        <div class="reveal">
+            <div class="section-label">My Skills</div>
+            <h2 class="section-title mb-10">What I <span>Know</span></h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+
+            <div class="skill-card reveal delay-1">
+                <div class="skill-icon" style="background: #3b82f626;">💻</div>
+                <h3>Beginner Programmer</h3>
+                <p>Learning Java, data structures, and databases.</p>
+                <div class="progress-bar-wrapper" style="margin-top: 16px;">
+                    <div class="progress-bar-fill" data-width="45%"></div>
+                </div>
+                <span>45% — Learning</span>
+            </div>
+
+            <div class="skill-card reveal delay-2">
+                <div class="skill-icon" style="background: #ec489926;">🎬</div>
+                <h3>Video Editor</h3>
+                <p>Editing basic videos and vlogs with CapCut.</p>
+                <div class="progress-bar-wrapper" style="margin-top: 16px;">
+                    <div class="progress-bar-fill" data-width="55%"></div>
+                </div>
+                <span>55% — Intermediate</span>
+            </div>
+
+            <div class="skill-card reveal delay-3">
+                <div class="skill-icon" style="background: #10b98126;">🎨</div>
+                <h3>Canva Designer</h3>
+                <p>Designing social graphics and presentations.</p>
+                <div class="progress-bar-wrapper" style="margin-top: 16px;">
+                    <div class="progress-bar-fill" data-width="70%"></div>
+                </div>
+                <span>70% — Proficient</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacts" style="padding: 80px; background: #111118;">
+    <div class="section max-w-6xl mx-auto">
+        <div class="reveal text-center" style="margin-bottom: 48px;">
+            <div class="section-label" style="justify-content: center;">My Contacts</div>
+            <h2 class="section-title">Contact Me!</h2>
+            <p style="color: #64748b; margin-top: 12px; font-size: 15px;">Feel free to reach out for collaborations or
+                just to say hello!</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto reveal">
+            <a href="https://www.instagram.com/ezekiel.reuben2/" target="_blank"
+               class="contact-card flex-col text-center">
+                <div class="contact-icon" style="background: #e1306c33; margin: 0 auto;">📷</div>
+                <span style="font-size: 14px; font-weight: 600; margin-top: 8px;">Instagram</span>
+            </a>
+            <a href="https://www.tiktok.com/@323k13l?_r=1&_t=ZS-96DjgBenHc5" target="_blank"
+               class="contact-card flex-col text-center">
+                <div class="contact-icon" style="background: #00000040; margin: 0 auto;">🎵</div>
+                <span style="font-size: 14px; font-weight: 600; margin-top: 8px;">TikTok</span>
+            </a>
+            <a href="https://wa.me/6283833175104" target="_blank" class="contact-card flex-col text-center">
+                <div class="contact-icon" style="background: #25d36633; margin: 0 auto;">💬</div>
+                <span style="font-size: 14px; font-weight: 600; margin-top: 8px;">WhatsApp</span>
+            </a>
+            <a href="mailto:ekandoko@student.ciputra.ac.id" target="_blank" class="contact-card flex-col text-center">
+                <div class="contact-icon" style="background: #00e5ff33; margin: 0 auto;">✉️</div>
+                <span style="font-size: 14px; font-weight: 600; margin-top: 8px;">Email</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <a href="index.html">ezekiel's.blog</a>. All rights reserved.</p>
+    <div style="display: flex; justify-content: center; gap: 24px; margin-top: 12px;">
+        <a href="https://www.instagram.com/ezekiel.reuben2/">Instagram</a>
+        <a href="https://www.tiktok.com/@323k13l?_r=1&_t=ZS-96DjgBenHc5">TikTok</a>
+        <a href="https://wa.me/6283833175104">WhatsApp</a>
+        <a href="mailto:ekandoko@student.ciputra.ac.id">Email</a>
+    </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
+
+

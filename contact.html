@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<nav id="navbar" class="navbar">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="nav-logo">ezekiel's<span>.blog</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="hobby.html">Hobby</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section style="padding: 128px 24px 64px; background: #111118; position: relative; overflow: hidden;">
+    <div style="position: absolute; bottom: -100px; right: -100px; width: 600px; height: 600px; border-radius: 50%; background: linear-gradient(135deg,#00e5ff12,transparent 70%); pointer-events: none;"></div>
+    <div class="max-w-6xl mx-auto text-center">
+        <div class="animate-fade-up">
+            <div class="section-label" style="justify-content: center;">Get in Touch</div>
+            <h1 class="section-title">Let's <span>Connect</span></h1>
+            <p style="color: #64748b; margin-top: 16px; font-size: 16px; max-width: 500px; margin-left: auto; margin-right: auto;">
+                Have a project idea, want to collaborate, or just want to say hello? My inbox is always open.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section style="padding: 80px 0;">
+    <div class="section max-w-5xl mx-auto">
+        <div class="flex flex-col lg:flex-row gap-10">
+
+            <div class="flex-1 reveal">
+                <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 24px;">Reach Out <span
+                        style="background: linear-gradient(135deg,#00e5ff,#7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Directly</span>
+                </h2>
+
+                <div class="flex flex-col gap-3 mb-6">
+                    <a href="mailto:ekandoko@student.ciputra.ac.id" target="_blank" class="contact-card">
+                        <div class="contact-icon" style="background: linear-gradient(135deg,#00e5ff26,#7c3aed26);">✉️
+                        </div>
+                        <div>
+                            <div style="font-size: 12px; color: #64748b; font-family: 'Space Mono',monospace;">EMAIL
+                            </div>
+                            <div style="font-weight: 600; font-size: 14px;">ekandoko@student.ciputra.ac.id</div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/ezekiel.reuben2/" target="_blank" class="contact-card">
+                        <div class="contact-icon" style="background: linear-gradient(135deg,#e1306c26,#c1358426);">📷
+                        </div>
+                        <div>
+                            <div style="font-size: 12px; color: #64748b; font-family: 'Space Mono',monospace;">
+                                INSTAGRAM
+                            </div>
+                            <div style="font-weight: 600; font-size: 14px;">@ezekielreuben2</div>
+                        </div>
+                    </a>
+
+                    <a href="https://wa.me/6283833175104" target="_blank" class="contact-card">
+                        <div class="contact-icon" style="background: linear-gradient(135deg,#25d36626,#128c7e26);">💬
+                        </div>
+                        <div>
+                            <div style="font-size: 12px; color: #64748b; font-family: 'Space Mono',monospace;">
+                                WHATSAPP
+                            </div>
+                            <div style="font-weight: 600; font-size: 14px;">+62 838-3317-5104</div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@323k13l?_r=1&_t=ZS-96DjgBenHc5" target="_blank"
+                       class="contact-card">
+                        <div class="contact-icon" style="background: linear-gradient(135deg,#0000004d,#69696933);">🎵
+                        </div>
+                        <div>
+                            <div style="font-size: 12px; color: #64748b; font-family: 'Space Mono',monospace;">TIKTOK
+                            </div>
+                            <div style="font-weight: 600; font-size: 14px;">@323k13l</div>
+                        </div>
+                    </a>
+                </div>
+
+                <a href="https://maps.app.goo.gl/CG9bWCj4rQwiFBzUA" target="_blank" class="contact-card">
+                    <div class="contact-icon" style="background: linear-gradient(135deg,#ef444426,#f4746e26);">📍</div>
+                    <div>
+                        <div style="font-size: 12px; color: #64748b; font-family: 'Space Mono',monospace;">LOCATION
+                        </div>
+                        <div style="font-weight: 600; font-size: 14px;">Surabaya, East Java, Indonesia</div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="flex-1 reveal delay-2">
+                <div style="background: #16161f; border: 1px solid #ffffff12; border-radius: 20px; padding: 32px; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg,#00e5ff,#7c3aed);"></div>
+                    <h3 style="font-size: 19px; font-weight: 700; margin-bottom: 24px;">Send a Message</h3>
+
+                    <form id="contact-form" class="flex flex-col gap-4">
+                        <div>
+                            <label style="display: block; font-size: 13px; font-family: 'Space Mono',monospace; color: #64748b; margin-bottom: 6px; letter-spacing: 0.05em;">YOUR
+                                NAME</label>
+                            <input type="text" required placeholder="e.g. John Doe"
+                                   style="width: 100%; background: #ffffff0a; border: 1px solid #ffffff12; border-radius: 10px; padding: 11px 16px; color: #f1f5f9; font-family: 'Outfit',sans-serif; font-size: 14px; outline: none; transition: border-color 0.3s;"
+                                   onfocus="this.style.borderColor='#00e5ff'"
+                                   onblur="this.style.borderColor='#ffffff12'"/>
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-size: 13px; font-family: 'Space Mono',monospace; color: #64748b; margin-bottom: 6px; letter-spacing: 0.05em;">EMAIL
+                                ADDRESS</label>
+                            <input type="email" required placeholder="your@email.com"
+                                   style="width: 100%; background: #ffffff0a; border: 1px solid #ffffff12; border-radius: 10px; padding: 11px 16px; color: #f1f5f9; font-family: 'Outfit',sans-serif; font-size: 14px; outline: none; transition: border-color 0.3s;"
+                                   onfocus="this.style.borderColor='#00e5ff'"
+                                   onblur="this.style.borderColor='#ffffff12'"/>
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-size: 13px; font-family: 'Space Mono',monospace; color: #64748b; margin-bottom: 6px; letter-spacing: 0.05em;">SUBJECT</label>
+                            <input type="text" required placeholder="What's this about?"
+                                   style="width: 100%; background: #ffffff0a; border: 1px solid #ffffff12; border-radius: 10px; padding: 11px 16px; color: #f1f5f9; font-family: 'Outfit',sans-serif; font-size: 14px; outline: none; transition: border-color 0.3s;"
+                                   onfocus="this.style.borderColor='#00e5ff'"
+                                   onblur="this.style.borderColor='#ffffff12'"/>
+                        </div>
+
+                        <div>
+                            <label style="display: block; font-size: 13px; font-family: 'Space Mono',monospace; color: #64748b; margin-bottom: 6px; letter-spacing: 0.05em;">MESSAGE</label>
+                            <textarea required placeholder="Your message here..." rows="4"
+                                      style="width: 100%; background: #ffffff0a; border: 1px solid #ffffff12; border-radius: 10px; padding: 11px 16px; color: #f1f5f9; font-family: 'Outfit',sans-serif; font-size: 14px; outline: none; transition: border-color 0.3s; resize: none;"
+                                      onfocus="this.style.borderColor='#00e5ff'"
+                                      onblur="this.style.borderColor='#ffffff12'"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary"
+                                style="width: 100%; justify-content: center; padding: 14px;">
+                            Send Message ✉️
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <a href="index.html">ezekiel's.blog</a>. All rights reserved.</p>
+    <div style="display: flex; justify-content: center; gap: 24px; margin-top: 12px;">
+        <a href="https://www.instagram.com/ezekiel.reuben2/">Instagram</a>
+        <a href="https://www.tiktok.com/@323k13l?_r=1&_t=ZS-96DjgBenHc5">TikTok</a>
+        <a href="https://wa.me/6283833175104">WhatsApp</a>
+        <a href="mailto:ekandoko@student.ciputra.ac.id">Email</a>
+    </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+    <title>Hobby</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<nav id="navbar" class="navbar">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="nav-logo">ezekiel's<span>.blog</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="hobby.html">Hobby</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section style="padding: 128px 24px 64px; background: #111118; position: relative; overflow: hidden;">
+    <div style="position: absolute; top: -100px; left: -100px; width: 500px; height: 500px; border-radius: 50%; background: linear-gradient(135deg,#ec48991a,transparent 70%); pointer-events: none;"></div>
+    <div class="max-w-6xl mx-auto">
+        <div class="animate-fade-up">
+            <div class="section-label">My Hobbies</div>
+            <h1 class="section-title">Things I enjoy<br><span>outside of coding</span></h1>
+            <p style="color: #64748b; margin-top: 16px; font-size: 16px;">Life is about balance! Here's what keeps me
+                inspired.</p>
+        </div>
+    </div>
+</section>
+
+<section style="padding: 80px;">
+    <div class="section max-w-6xl mx-auto">
+        <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+            <div class="flex-1 reveal">
+                <div class="section-label">Creative Outlet</div>
+                <h2 style="font-size: 32px; font-weight: 800; margin-bottom: 16px;">Canva
+                    <span style="background: linear-gradient(135deg,#00e5ff,#7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Design</span>
+                </h2>
+                <p style="color: #64748b; line-height: 1.7; font-size: 15px;">Designing has become one of my favorite
+                    creative outlets. From social media posts to presentations, I love turning ideas into
+                    beautiful visuals using Canva.</p>
+
+                <div class="grid grid-cols-2 gap-3 mt-6">
+                    <div class="stat-box">
+                        <div style="font-size: 11px; color: #00e5ff; font-family: 'Space Mono',monospace; margin-bottom: 5px;">
+                            ⭐ Favorite Style
+                        </div>
+                        <div style="font-size: 14px; font-weight: 600;">Minimalist & Modern</div>
+                    </div>
+                    <div class="stat-box">
+                        <div style="font-size: 11px; color: #00e5ff; font-family: 'Space Mono',monospace; margin-bottom: 5px;">
+                            Designs Created
+                        </div>
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex-1 reveal delay-2">
+                <div class="hobby-card">
+                    <div style="overflow:hidden;border-radius:20px 20px 0 0;">
+                        <img src="images/canva.png" alt="Canva Design"
+                             style=" width: 100%; height: 280px; object-fit: cover; display: block; transition: transform .5s ease;"
+                             onmouseover="this.style.transform='scale(1.04)'"
+                             onmouseout="this.style.transform='scale(1)'"/>
+                    </div>
+                    <div style="padding:20px;">
+                        <p style="font-size:14px;color:#64748b;">Using Canva to craft visuals for social
+                            media, class projects, and personal branding.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="padding: 80px 0; background: #111118;">
+    <div class="section max-w-6xl mx-auto">
+        <div class="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-16">
+            <div class="flex-1 reveal">
+                <div class="section-label">Imagination Fuel</div>
+                <h2 style="font-size: 32px; font-weight: 800; margin-bottom: 16px;">Reading
+                    <span style="background: linear-gradient(135deg,#ec4899,#7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Comics</span>
+                </h2>
+                <p style="color: #64748b; line-height: 1.7; font-size: 15px; margin-bottom: 24px;">Manga and comics
+                    fuel my imagination and creativity. The storytelling, art, and world-building inspire me both as a
+                    developer and as a person.</p>
+
+                <div style="font-size: 12px; font-family: 'Space Mono',monospace; color: #00e5ff; margin-bottom: 12px; letter-spacing: 0.1em;">
+                    CURRENT READING LIST
+                </div>
+                <div class="flex flex-col gap-2">
+                    <div class="manga-item">
+                        <span style="font-size: 19px;">⭐</span>
+                        <div>
+                            <div style="font-weight: 600; font-size: 14px;">One Piece</div>
+                            <div style="font-size: 12px; color: #64748b;">Adventure</div>
+                        </div>
+                    </div>
+                    <div class="manga-item">
+                        <span style="font-size: 19px;">⭐</span>
+                        <div>
+                            <div style="font-weight: 600; font-size: 14px;">Naruto</div>
+                            <div style="font-size: 12px; color: #64748b;">Action</div>
+                        </div>
+                    </div>
+                    <div class="manga-item">
+                        <span style="font-size: 19px;">⭐</span>
+                        <div>
+                            <div style="font-weight: 600; font-size: 14px;">Attack on Titan</div>
+                            <div style="font-size: 12px; color: #64748b;">Dark Fantasy</div>
+                        </div>
+                    </div>
+                    <div class="manga-item">
+                        <span style="font-size: 19px;">⭐</span>
+                        <div>
+                            <div style="font-weight: 600; font-size: 14px;">My Hero Academia</div>
+                            <div style="font-size: 12px; color: #64748b;">Superhero</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex-1 reveal delay-2">
+                <div class="hobby-card">
+                    <div style="overflow:hidden;border-radius:20px 20px 0 0;">
+                        <img src="images/manga.png" alt="Reading Comics"
+                             style="width:100%;height:280px;object-fit:cover;display:block;transition:transform .5s ease;"
+                             onmouseover="this.style.transform='scale(1.04)'"
+                             onmouseout="this.style.transform='scale(1)'"/>
+                    </div>
+                    <div style="padding: 20px;">
+                        <p style="font-size: 14px; color: #64748b;">Manga fuels my creative side and keeps me motivated
+                            to build great stories through code.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section style="padding: 80px 0;">
+    <div class="section max-w-6xl mx-auto">
+        <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
+            <div class="flex-1 reveal">
+                <div class="section-label">Stay Active</div>
+                <h2 style="font-size: 32px; font-weight: 800; margin-bottom: 16px;"><span
+                        style="background: linear-gradient(135deg,#10b981,#00e5ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Jogging</span>
+                </h2>
+                <p style="color: #64748b; line-height: 1.7; font-size: 15px;">Jogging clears my mind and keeps
+                    me healthy. There's something meditative about jogging early in the morning. It helps me think
+                    through complex coding problems.</p>
+
+                <div class="grid grid-cols-2 gap-3 mt-6">
+                    <div class="stat-box">
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">KM Tracked</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">7</div>
+                        <div class="stat-label">Sessions</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex-1 reveal delay-2">
+                <div class="hobby-card">
+                    <div style="overflow:hidden;border-radius:20px 20px 0 0;">
+                        <img src="images/jogging.png" alt="Jogging"
+                             style="width:100%;height:280px;object-fit:cover;object-position:center;display:block;transition:transform .5s ease;"
+                             onmouseover="this.style.transform='scale(1.04)'"
+                             onmouseout="this.style.transform='scale(1)'"/>
+                    </div>
+                    <div style="padding: 20px;">
+                        <p style="font-size: 14px; color: #64748b;">Morning runs clear my head and make me more
+                            productive throughout the day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <a href="index.html">ezekiel's.blog</a>. All rights reserved.</p>
+    <div style="display: flex; justify-content: center; gap: 24px; margin-top: 12px;">
+        <a href="https://www.instagram.com/ezekiel.reuben2/">Instagram</a>
+        <a href="https://www.tiktok.com/@323k13l?_r=1&_t=ZS-96DjgBenHc5">TikTok</a>
+        <a href="https://wa.me/6283833175104">WhatsApp</a>
+        <a href="mailto:ekandoko@student.ciputra.ac.id">Email</a>
+    </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
+
+

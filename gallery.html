@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<nav id="navbar" class="navbar">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a href="index.html" class="nav-logo">ezekiel's<span>.blog</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="hobby.html">Hobby</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section style="padding: 128px 24px 64px; background: #111118; position: relative; overflow: hidden;">
+    <div style="position: absolute; top: -100px; right: -50px; width: 500px; height: 500px; border-radius: 50%; background: linear-gradient(135deg,#00e5ff14,transparent 70%); pointer-events: none;"></div>
+    <div class="max-w-6xl mx-auto">
+        <div class="animate-fade-up">
+            <div class="section-label">My Gallery Portfolios</div>
+            <h1 class="section-title">My <span>Gallery</span></h1>
+            <p style="color: #64748b; margin-top: 16px; font-size: 15px;">A collection of my works, designs, and
+                projects.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-3 mt-6 animate-fade-up delay-2">
+            <button class="filter-btn btn-primary text-sm" data-filter="all"
+                    style="padding: 6px 16px; font-size: 13px;">All
+            </button>
+            <button class="filter-btn btn-outline text-sm" data-filter="design"
+                    style="padding: 6px 16px; font-size: 13px;">Design
+            </button>
+            <button class="filter-btn btn-outline text-sm" data-filter="program"
+                    style="padding: 6px 16px; font-size: 13px;">Program
+            </button>
+        </div>
+    </div>
+</section>
+
+<section style="padding: 64px 0;">
+    <div class="section max-w-6xl mx-auto">
+        <div class="gallery-grid">
+            <div class="gallery-item reveal" data-category="design">
+                <img src="images/badminton.png" alt="Badminton Sports Poster"
+                     style="width:100%;height:100%;object-fit:cover;display:block;"/>
+                <div class="gallery-overlay">
+                    <span style="font-size:0.8rem;font-weight:600;">Badminton Sports Poster</span>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal delay-1" data-category="design">
+                <img src="images/dodgeball.png" alt="Dodgeball Sports Poster"
+                     style="width:100%;height:100%;object-fit:cover;display:block;"/>
+                <div class="gallery-overlay">
+                    <span style="font-size:0.8rem;font-weight:600;">Dodgeball Sports Poster</span>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal delay-2" data-category="program">
+                <img src="images/type2.png" alt="TypeMaster Screenshot"
+                     style="width:100%;height:100%;object-fit:cover;display:block;"/>
+                <div class="gallery-overlay">
+                    <span style="font-size:0.8rem;font-weight:600;">TypeMaster – Typing Game</span>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal delay-1" data-category="design">
+                <img src="images/typePoster.png" alt="TypeMaster Logo"
+                     style="width:100%;height:100%;object-fit:cover;display:block;"/>
+                <div class="gallery-overlay">
+                    <span style="font-size:0.8rem;font-weight:600;">TypeMaster Logo Design</span>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal delay-2" data-category="program">
+                <img src="images/space.png" alt="Space Invaders Game"
+                     style="width:100%;height:100%;object-fit:cover;display:block;"/>
+                <div class="gallery-overlay">
+                    <span style="font-size:0.8rem;font-weight:600;">Space Invaders Game</span>
+                </div>
+            </div>
+
+            <div class="gallery-item reveal delay-2" data-category="design">
+                <img src="images/patria.png" alt="Patria Poster"
+                     style="width:100%;height:100%;object-fit:cover;display:block;"/>
+                <div class="gallery-overlay">
+                    <span style="font-size:0.8rem;font-weight:600;">Patria Poster</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <a href="index.html">ezekiel's.blog</a>. All rights reserved.</p>
+    <div style="display: flex; justify-content: center; gap: 24px; margin-top: 12px;">
+        <a href="https://www.instagram.com/ezekiel.reuben2/">Instagram</a>
+        <a href="https://www.tiktok.com/@323k13l?_r=1&_t=ZS-96DjgBenHc5">TikTok</a>
+        <a href="https://wa.me/6283833175104">WhatsApp</a>
+        <a href="mailto:ekandoko@student.ciputra.ac.id">Email</a>
+    </div>
+</footer>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+
